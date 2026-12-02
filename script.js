@@ -3,12 +3,12 @@
    title：作品名稱　year：年份　note：一句說明（可以留空 ""）
    alt：給看不到圖的人聽的描述（用一句話說圖裡有什麼） */
 const WORKS = [
-  { file: "images/work1.jpg", title: "作品名稱 01", year: "2026", note: "媒材或一句說明", alt: "作品 01" },
-  { file: "images/work2.jpg", title: "作品名稱 02", year: "2026", note: "媒材或一句說明", alt: "作品 02" },
-  { file: "images/work3.jpg", title: "作品名稱 03", year: "2025", note: "媒材或一句說明", alt: "作品 03" },
-  { file: "images/work4.jpg", title: "作品名稱 04", year: "2025", note: "媒材或一句說明", alt: "作品 04" },
-  { file: "images/work5.jpg", title: "作品名稱 05", year: "2024", note: "媒材或一句說明", alt: "作品 05" },
-  { file: "images/work6.jpg", title: "作品名稱 06", year: "2024", note: "媒材或一句說明", alt: "作品 06" },
+  { file: "images/work1.jpg", title: "二創作品 ", year: "2026", note: "原神", alt: "作品 01" },
+  { file: "images/work2.jpg", title: "個人創作 - 雪地薔薇", year: "2026", note: "雪地中綻放的薔薇雙胞胎，會帶走迷失的旅客", alt: "作品 02" },
+  { file: "images/work3.jpg", title: "二創作品", year: "2026", note: "傳說對決echo", alt: "作品 03" },
+  { file: "images/work4.jpg", title: "黯翼鎔核", year: "2025", note: "傳說對決設計比賽-優選", alt: "作品 04" },
+  { file: "images/work5.jpg", title: "二創作品", year: "2024", note: "蝴蝶忍", alt: "作品 05" },
+  { file: "images/work6.jpg", title: "二創作品 06", year: "2024", note: "kpop demon hunters", alt: "作品 06" },
 ];
 
 /* ---------- 1. 把作品排進頁面 ---------- */

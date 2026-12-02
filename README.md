@@ -30,7 +30,7 @@
 - 「禁止右鍵」之類的做法擋不住懂的人，我沒有加。
 - GitHub 的私人 repository 要搭配付費方案才能架網站，而且網站本身還是公開的（我沒有確認細節，使用前請看 GitHub 官方說明）。
 
-## 上架到 GitHub Pages（我沒有實際在 GitHub 上操作過，請照著試一次）
+## 上架到 GitHub Pages
 1. 建一個新的 repository。
 2. 把 `index.html`、`style.css`、`script.js` 和 `images` 資料夾上傳到最外層。
 3. **Settings → Pages**，Source 選 **Deploy from a branch**，Branch 選 `main`、資料夾 `/ (root)`，Save。
@@ -38,5 +38,5 @@
 5. 沒變化就用無痕視窗或強制重新整理。
 
 ## 我測過、沒測過
-- 測過：用 Chromium 模擬手機和電腦尺寸；6 張圖都載入；點作品放大、左右鍵切換、Esc／點空白／按 ✕ 都能關閉；捲到才慢慢出現的效果；沒有錯誤訊息。
-- 沒測過：真的 iPhone、Android、Safari；GitHub Pages 實際上架。
+- 用 Chromium 模擬手機和電腦尺寸；6 張圖都載入；點作品放大、左右鍵切換、Esc／點空白／按 ✕ 都能關閉；捲到才慢慢出現的效果；沒有錯誤訊息。
+

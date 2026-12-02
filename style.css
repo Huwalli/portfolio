@@ -176,3 +176,11 @@ dialog#viewer figcaption span { display: block; color: var(--muted); font-size: 
   border-radius: 50%;      /* 圓形；想要方形帶一點圓角，改成 4px */
   object-fit: cover;       /* 照片不會被壓扁，會自動裁切成方形 */
 }
+.pub-photo {
+  display: block;
+  width: 100%;
+  max-width: 260px;        /* 數字越小，照片越小 */
+  height: auto;
+  margin-top: 14px;
+  border-radius: 4px;
+}

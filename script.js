@@ -5,10 +5,10 @@
 const WORKS = [
   { file: "images/work1.jpg", title: "作品名稱 01", year: "2026", note: "媒材或一句說明", alt: "作品 01" },
   { file: "images/work2.jpg", title: "作品名稱 02", year: "2026", note: "媒材或一句說明", alt: "作品 02" },
-  { file: "images/work-3.svg", title: "作品名稱 03", year: "2025", note: "媒材或一句說明", alt: "作品 03" },
-  { file: "images/work-4.svg", title: "作品名稱 04", year: "2025", note: "媒材或一句說明", alt: "作品 04" },
-  { file: "images/work-5.svg", title: "作品名稱 05", year: "2024", note: "媒材或一句說明", alt: "作品 05" },
-  { file: "images/work-6.svg", title: "作品名稱 06", year: "2024", note: "媒材或一句說明", alt: "作品 06" },
+  { file: "images/work3.jpg", title: "作品名稱 03", year: "2025", note: "媒材或一句說明", alt: "作品 03" },
+  { file: "images/work4.jpg", title: "作品名稱 04", year: "2025", note: "媒材或一句說明", alt: "作品 04" },
+  { file: "images/work5.jpg", title: "作品名稱 05", year: "2024", note: "媒材或一句說明", alt: "作品 05" },
+  { file: "images/work6.jpg", title: "作品名稱 06", year: "2024", note: "媒材或一句說明", alt: "作品 06" },
 ];
 
 /* ---------- 1. 把作品排進頁面 ---------- */

@@ -179,7 +179,7 @@ dialog#viewer figcaption span { display: block; color: var(--muted); font-size: 
 .pub-photo {
   display: block;
   width: 100%;
-  max-width: 260px;        /* 數字越小，照片越小 */
+  max-width: 200px;        /* 數字越小，照片越小 */
   height: auto;
   margin-top: 14px;
   border-radius: 4px;

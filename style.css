@@ -168,3 +168,11 @@ dialog#viewer figcaption span { display: block; color: var(--muted); font-size: 
   .section { padding: 64px 0; }
   .site-header nav a { margin-left: 16px; }
 }
+.portrait {
+  display: block;
+  width: 160px;
+  height: 160px;
+  margin-bottom: 24px;
+  border-radius: 50%;      /* 圓形；想要方形帶一點圓角，改成 4px */
+  object-fit: cover;       /* 照片不會被壓扁，會自動裁切成方形 */
+}

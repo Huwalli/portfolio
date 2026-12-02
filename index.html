@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Huwalli｜插畫・教學・研究</title>
+  <meta name="description" content="Huwalli 的個人網站：插畫作品集，以及程式教學與研究。">
+  <!-- 請搜尋與 AI 爬蟲不要使用圖片（只有守規矩的爬蟲會遵守，擋不住有心人） -->
+  <meta name="robots" content="noai, noimageai">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Huwalli｜插畫・教學・研究">
+  <meta property="og:description" content="插畫作品集，以及程式教學與研究。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161616'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EH%3C/text%3E%3C/svg%3E">
+  <!-- 有支援動畫才啟用「慢慢出現」效果，避免閃一下 -->
+  <script>
+    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("js");
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 上方選單 -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top">Huwalli</a>
+      <nav aria-label="主選單">
+        <a href="#illustration">插畫</a>
+        <a href="#about">教學與研究</a>
+        <a href="#contact">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 開頭 -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="roles">插畫・教學・研究</p>
+        <h1>Huwalli</h1>
+        <!-- ✏️ 改這裡：換成你自己的一句話介紹 -->
+        <p class="statement">我畫插畫，也教孩子寫程式、做教育研究。<br>用畫面和程式，把想法變成別人看得懂的樣子。</p>
+        <p class="hero-links">
+          <a class="btn" href="#illustration">看作品</a>
+          <a class="btn line" href="#about">教學與研究</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 插畫 -->
+    <section id="illustration" class="section">
+      <div class="wrap">
+        <p class="eyebrow reveal">Illustration</p>
+        <h2 class="reveal">插畫</h2>
+        <p class="lead reveal">選錄的作品。點一下可以看大圖。</p>
+        <!-- 作品會由 script.js 裡的 WORKS 清單自動排進來 -->
+        <div id="gallery" class="gallery"></div>
+      </div>
+    </section>
+
+    <!-- 教學與研究 -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <p class="eyebrow reveal">Teaching &amp; Research</p>
+        <h2 class="reveal">教學與研究</h2>
+
+        <div class="row reveal">
+          <h3>關於我</h3>
+          <div>
+            <!-- ✏️ 改這裡：貼上你的自我介紹（可以分成兩三段） -->
+            <p>在這裡寫你的自我介紹。可以說說你怎麼開始畫畫、怎麼開始教學，以及現在在做的事。建議兩到三段，每段不要太長。</p>
+            <dl class="facts">
+              <!-- ✏️ 改這裡：右邊的字換成你的資料，不需要的整組刪掉 -->
+              <dt>現職</dt><dd>教師（程式與科技課程）</dd>
+              <dt>研究</dt><dd>碩士研究：K-12 程式教育與 AI 輔助學習</dd>
+              <dt>專長</dt><dd>插畫、程式教學、課程設計</dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="row reveal">
+          <h3>教學</h3>
+          <ul class="items">
+            <!-- ✏️ 改這裡：每一個 <li> 是一門課，不夠就複製一個 -->
+            <li>
+              <p class="item-title">程式設計入門</p>
+              <p class="item-meta">國小高年級至國中・線上課程</p>
+              <p>從網頁開始，學會看懂 AI 寫的程式，並檢查它對不對。</p>
+            </li>
+            <li>
+              <p class="item-title">課程名稱 B</p>
+              <p class="item-meta">對象・上課方式</p>
+              <p>用一句話說明這門課教什麼、學生會做出什麼。</p>
+            </li>
+            <li>
+              <p class="item-title">課程名稱 C</p>
+              <p class="item-meta">對象・上課方式</p>
+              <p>用一句話說明這門課教什麼、學生會做出什麼。</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="row reveal">
+          <h3>研究</h3>
+          <ul class="items">
+            <!-- ✏️ 改這裡：研究題目、發表、報告都可以放 -->
+            <li>
+              <p class="item-title">研究題目（碩士論文，進行中）</p>
+              <p class="item-meta">2026</p>
+              <p>用兩三句話說明你研究什麼、為什麼重要。</p>
+            </li>
+            <li>
+              <p class="item-title">發表或報告名稱</p>
+              <p class="item-meta">場合・年份</p>
+              <p>一句話說明內容。</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 聯絡 -->
+    <section id="contact" class="section">
+      <div class="wrap">
+        <p class="eyebrow reveal">Contact</p>
+        <h2 class="reveal">聯絡</h2>
+        <p class="lead reveal">插畫委託與合作邀請，請從這裡聯絡。</p>
+        <p class="reveal">
+          <a class="btn" href="https://lit.link/huwalli" target="_blank" rel="noopener">委託與聯絡方式 ↗</a>
+        </p>
+        <!-- ✏️ 想放 Email 的話，把下面這行的註解拿掉，並改成你的信箱
+        <p class="reveal">Email：<a href="mailto:你的信箱@example.com">你的信箱@example.com</a></p>
+        -->
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> Huwalli</p>
+    </div>
+  </footer>
+
+  <!-- 點作品後的放大畫面 -->
+  <dialog id="viewer" aria-label="作品大圖">
+    <button type="button" class="v-btn v-close" aria-label="關閉">✕</button>
+    <button type="button" class="v-btn v-nav prev" aria-label="上一張">‹</button>
+    <figure>
+      <img id="viewerImg" alt="">
+      <figcaption id="viewerCap"></figcaption>
+    </figure>
+    <button type="button" class="v-btn v-nav next" aria-label="下一張">›</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

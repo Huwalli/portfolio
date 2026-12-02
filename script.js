@@ -3,8 +3,8 @@
    title：作品名稱　year：年份　note：一句說明（可以留空 ""）
    alt：給看不到圖的人聽的描述（用一句話說圖裡有什麼） */
 const WORKS = [
-  { file: "images/work-1.svg", title: "作品名稱 01", year: "2026", note: "媒材或一句說明", alt: "作品 01" },
-  { file: "images/work-2.svg", title: "作品名稱 02", year: "2026", note: "媒材或一句說明", alt: "作品 02" },
+  { file: "images/work1.jpg", title: "作品名稱 01", year: "2026", note: "媒材或一句說明", alt: "作品 01" },
+  { file: "images/work2.jpg", title: "作品名稱 02", year: "2026", note: "媒材或一句說明", alt: "作品 02" },
   { file: "images/work-3.svg", title: "作品名稱 03", year: "2025", note: "媒材或一句說明", alt: "作品 03" },
   { file: "images/work-4.svg", title: "作品名稱 04", year: "2025", note: "媒材或一句說明", alt: "作品 04" },
   { file: "images/work-5.svg", title: "作品名稱 05", year: "2024", note: "媒材或一句說明", alt: "作品 05" },
